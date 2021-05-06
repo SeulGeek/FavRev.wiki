@@ -43,9 +43,9 @@
 **4-2. Storage box**
 - There is a list of restaurant that user wants to go to.
 
-**4-3. Friend's favorite restaurant**
+**4-3. list of friends**
 - If user tab the "friends", go to screen and then pop up dialog to request contacts permission
- -> The request of contacts permission is not required. 
+ -> The request of contacts permission is not required. (User can deny the permission.)
  -> If user approved the contacts permission, get the information from device's contacts.
 - User can see list of friend
  -> If user click the friend, user can see the friend's favorite restaurant list. (This information is same with friend's storage list)
